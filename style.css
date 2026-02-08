@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.8;
+  background-color: #f4f6f8;
+  color: #1f2937;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #0f766e;
+  padding: 12px 0;
+  text-align: center;
+  z-index: 1000;
+}
+
+nav a {
+  color: #ecfeff;
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header {
+  min-height: 55vh;
+  padding-top: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(to bottom, #0f766e, #134e4a);
+  color: #ffffff;
+}
+
+header h1 {
+  font-size: 2.8rem;
+}
+
+header p {
+  margin-top: 6px;
+  font-size: 1.1rem;
+}
+
+.tagline {
+  font-style: italic;
+  opacity: 0.9;
+}
+
+section {
+  max-width: 900px;
+  margin: auto;
+  padding: 80px 8% 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  color: #0f766e;
+  border-bottom: 2px solid #0f766e;
+  padding-bottom: 6px;
+}
+
+#about {
+  text-align: center;
+  font-size: 1.05rem;
+}
+
+#experience h3 {
+  margin-top: 20px;
+  color: #134e4a;
+}
+
+#experience ul {
+  margin: 10px 0 20px 20px;
+}
+
+#education hr {
+  border: none;
+  border-top: 1px solid #d1d5db;
+  margin: 25px 0;
+}
+
+#education p {
+  margin-bottom: 18px;
+}
+
+#skills ul {
+  margin-left: 20px;
+  list-style-type: disc;
+}
+
+#contact {
+  background-color: #e5e7eb;
+  text-align: center;
+  padding: 40px 8%;
+}
+
+#contact p {
+  margin: 8px 0;
+}
+
+#contact a {
+  color: #0f766e;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #111827;
+  color: #9ca3af;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 6px 0;
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+  }
+}
